@@ -1,4 +1,4 @@
-### android aidl 多`module`版的实现 [`pojo`类型数据的双向传递 service <--> client]
+> 多`module`版,`pojo`类型数据的双向传递 [service <--> client]
 
 1. `android`中如何进行跨进程通信的？
 2. `aidl`是什么？
